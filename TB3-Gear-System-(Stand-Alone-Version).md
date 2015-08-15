@@ -1,5 +1,3 @@
-####TB3 Gear System (Stand Alone Version)
-
 This document details the implementation and usage of the TB3 standalone gear system outside of the TB3 mission framework.
 
 You will require the following to implement this gear script:
